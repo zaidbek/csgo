@@ -1,0 +1,269 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+}
+
+/* === GLOBAL === */
+body {
+  background-color: #0f1923;
+  color: #d1d1d1;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === HEADER === */
+.header {
+  width: 1273px;
+  height: 554px;
+  background-color: #0b1218;
+  background-image: url("./imagge/rasm1.jpg");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 2px solid #1b2838;
+  position: sticky;
+  z-index: 1000;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+.nav__bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #f1f1f1;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* === NAV MENU === */
+.list {
+  display: flex;
+  gap: 30px;
+}
+
+.list__link {
+  color: #c2c2c2;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+.list__link:hover {
+  color: #ffd700;
+}
+
+/* === SEARCH FORM === */
+.header__form {
+  position: relative;
+}
+
+.header__form input {
+  padding: 8px 40px 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #2f4b6a;
+  outline: none;
+  background-color: #1b2838;
+  color: #fff;
+}
+
+.header__form input::placeholder {
+  color: #aaa;
+}
+
+.header__form i {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+}
+
+/* === LANGUAGE BUTTON === */
+.header__btn {
+  background-color: #1b2838;
+  border: 1px solid #2f4b6a;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.header__btn:hover {
+  background-color: #2f4b6a;
+}
+
+/* === HERO SECTION === */
+.main:first-of-type {
+  background: linear-gradient(to top, rgba(15,25,35,0.95), rgba(15,25,35,0.2)), 
+  url('./csgo-banner.jpg') center/cover no-repeat;
+  height: 450px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 2px solid #1b2838;
+}
+
+.products__title {
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 40px 0 10px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+
+/* === MAJOR UPDATES (IMAGES) === */
+.info {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  background-color: #0b1218;
+  padding: 40px 0;
+}
+
+.info img {
+  width: 320px;
+  height: 180px;
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  object-fit: cover;
+  border: 2px solid transparent;
+}
+
+.info img:hover {
+  transform: scale(1.05);
+  border: 2px solid #ffd700;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2);
+}
+
+/* === ARTICLE / QUTI SECTION === */
+.quti {
+  background-color: #1b2838;
+
+  gap: 25px;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  color: #cbd5e0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quti2{
+    display: flex;
+  align-items: flex-start;
+}
+
+.quti:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+
+.quti img {
+  width: 45%;
+  max-width: 450px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.quti .content {
+  flex: 1;
+}
+
+.quti .title {
+  font-size: 1.3rem;
+  color: #ffd700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.quti .text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #d1d1d1;
+}
+.title {
+  font-size: 1.4rem;
+  color: #ffd700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  
+}
+
+.text {
+    display: flex;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #ccc;
+}
+
+/* === FOOTER === */
+.footer {
+  background-color: #0b1218;
+  border-top: 2px solid #1b2838;
+  padding: 25px 0;
+}
+
+.footer .nav__bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer .logo img {
+  width: 90px;
+}
+
+.footer .list {
+  display: flex;
+  gap: 25px;
+}
+
+.footer .list__link {
+  color: #a8b3c2;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.list__linkk{
+    color: gold;
+}
+
+.footer .list__link:hover {
+  color: #ffd700;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .quti {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .quti img {
+    width: 100%;
+  }
+
+  .quti .content {
+    width: 100%;
+  }
+}
